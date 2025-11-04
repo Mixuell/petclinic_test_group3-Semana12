@@ -1,0 +1,15 @@
+/Users/jheremy/Desktop/tecsup/4to-ciclo/construccion-pruebas-software/petclinic_test_group3/src/main/java/com/tecsup/petclinic/PetClinicApplication.java
+/Users/jheremy/Desktop/tecsup/4to-ciclo/construccion-pruebas-software/petclinic_test_group3/src/main/java/com/tecsup/petclinic/dtos/PetDTO.java
+/Users/jheremy/Desktop/tecsup/4to-ciclo/construccion-pruebas-software/petclinic_test_group3/src/main/java/com/tecsup/petclinic/dtos/SpecialtyDTO.java
+/Users/jheremy/Desktop/tecsup/4to-ciclo/construccion-pruebas-software/petclinic_test_group3/src/main/java/com/tecsup/petclinic/entities/Pet.java
+/Users/jheremy/Desktop/tecsup/4to-ciclo/construccion-pruebas-software/petclinic_test_group3/src/main/java/com/tecsup/petclinic/entities/Specialty.java
+/Users/jheremy/Desktop/tecsup/4to-ciclo/construccion-pruebas-software/petclinic_test_group3/src/main/java/com/tecsup/petclinic/exceptions/PetNotFoundException.java
+/Users/jheremy/Desktop/tecsup/4to-ciclo/construccion-pruebas-software/petclinic_test_group3/src/main/java/com/tecsup/petclinic/exceptions/SpecialtyNotFoundException.java
+/Users/jheremy/Desktop/tecsup/4to-ciclo/construccion-pruebas-software/petclinic_test_group3/src/main/java/com/tecsup/petclinic/mappers/PetMapper.java
+/Users/jheremy/Desktop/tecsup/4to-ciclo/construccion-pruebas-software/petclinic_test_group3/src/main/java/com/tecsup/petclinic/mappers/SpecialtyMapper.java
+/Users/jheremy/Desktop/tecsup/4to-ciclo/construccion-pruebas-software/petclinic_test_group3/src/main/java/com/tecsup/petclinic/repositories/PetRepository.java
+/Users/jheremy/Desktop/tecsup/4to-ciclo/construccion-pruebas-software/petclinic_test_group3/src/main/java/com/tecsup/petclinic/repositories/SpecialtyRepository.java
+/Users/jheremy/Desktop/tecsup/4to-ciclo/construccion-pruebas-software/petclinic_test_group3/src/main/java/com/tecsup/petclinic/services/PetService.java
+/Users/jheremy/Desktop/tecsup/4to-ciclo/construccion-pruebas-software/petclinic_test_group3/src/main/java/com/tecsup/petclinic/services/PetServiceImpl.java
+/Users/jheremy/Desktop/tecsup/4to-ciclo/construccion-pruebas-software/petclinic_test_group3/src/main/java/com/tecsup/petclinic/services/SpecialtyService.java
+/Users/jheremy/Desktop/tecsup/4to-ciclo/construccion-pruebas-software/petclinic_test_group3/src/main/java/com/tecsup/petclinic/services/SpecialtyServiceImpl.java

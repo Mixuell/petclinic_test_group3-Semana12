@@ -1,0 +1,8 @@
+com/tecsup/petclinic/services/PetServiceTest.class
+com/tecsup/petclinic/services/SpecialtyServiceTest.class
+com/tecsup/petclinic/services/OwnerServiceTest.class
+com/tecsup/petclinic/services/PetServiceMockitoTest.class
+com/tecsup/petclinic/services/SpecialtyServiceMockitoTest.class
+com/tecsup/petclinic/util/TObjectCreator.class
+com/tecsup/petclinic/PetClinicApplicationTests.class
+com/tecsup/petclinic/services/VetServiceTest.class
